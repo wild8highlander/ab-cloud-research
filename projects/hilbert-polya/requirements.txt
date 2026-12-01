@@ -6,4 +6,4 @@ openpyxl>=3.1
 Pillow>=10.0
 pypdf>=6.21.4
 pytest>=9.2.0
-streamlit>=1.30; # Bridge Explorer (optional)
+streamlit>=1.67.0; # Bridge Explorer (optional)
