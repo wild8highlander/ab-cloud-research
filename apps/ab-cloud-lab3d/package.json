@@ -14,11 +14,11 @@
     "@phosphor-icons/react": "^2.1.10",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "three": "^0.169.0"
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.4.11"
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=18.0.0"
