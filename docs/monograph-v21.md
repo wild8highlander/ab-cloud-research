@@ -1,27 +1,23 @@
----
-title: Original v21 edition (author's original + English)
----
+# Monograph — original v21 edition
 
-# The original v21 monograph
+The original **v21 edition** is the first public book-length edition of the
+AB-Cloud research programme. It is archived, unmodified, under
+[`projects/monographs/original-v21/`](https://github.com/wild8highlander/ab-cloud-research/tree/main/projects/monographs/original-v21)
+in the repository, in both Russian and English.
 
-`monographs/original-v21/` preserves the **author's original text** with its
-own analytical interpretations — the V01–V115 verification narrative
-(Appendix F) — and adds a complete **English edition**.
+## Why an archived edition matters
 
-| Edition | Path | Formats |
-|---|---|---|
-| Русский (оригинал) | `monographs/original-v21/ru/text/` | docx · pdf · html · md |
-| English edition | `monographs/original-v21/en/text/` | docx · pdf · html · md |
-| Presentations | `monographs/original-v21/{ru,en}/presentation/` | pptx, 16 slides each |
-| Shared figures | `monographs/original-v21/media/` | 74 images |
+The archived edition is part of the project's integrity model: later editions
+may refine wording, figures and test coverage, but the original text stays
+frozen exactly as it was released. Anyone comparing a claim across editions
+can trace what changed and what did not.
 
-## How v21 and v22 relate
+## Contents
 
-- **v21** — the author's narrative: analytical interpretations, the
-  V01–V115 runs, the T-symmetry hypothesis (GUE as a black-hole analogue),
-  Galois channels of PSL(2,7), Connes spectral action.
-- **v22** — the consolidated, test-anchored edition written from scratch on
-  the verified 37-test suite.
+- The full v21 text in Russian and English.
+- The figure set belonging to that edition.
+- The verification claims as they stood at release, with pointers to the run
+  artifacts under
+  [`results/`](https://github.com/wild8highlander/ab-cloud-research/tree/main/results).
 
-Cite v22 for the suite numbers; cite v21 for the original narrative and
-analytical interpretations.
+For the current editions, see the [overview](monographs.md).

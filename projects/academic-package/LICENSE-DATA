@@ -1,0 +1,73 @@
+# PROPRIETARY DATA ADDENDUM — UNIFIED ACADEMIC PACKAGE
+# (Ведомственная лицензия данных — строго личная проприетарная)
+
+**Copyright (c) 2026 Isaev Iskhak Khamzatovich (ORCID 0009-0003-7299-0701).**
+**ALL RIGHTS RESERVED. Все права принадлежат автору полностью и исключительно.**
+
+---
+
+## ENGLISH
+
+This addendum governs the **data components** of the unified academic package:
+the curated datasets, the raw and processed run data, the verdict ledgers and
+JSON registries, the schemas and codebooks, the checksums, the 50,000-zero
+tables and all other structured content. It is **not** an open-data licence:
+this is not ODbL, CC0, CC BY or any other open database/content licence.
+
+The **umbrella licence** — [`LICENSE`](LICENSE) (Strictly Personal Proprietary
+Licence) — governs everything; this addendum only makes the data-specific
+consequences explicit:
+
+1. **The only permitted data use** is viewing, reading and downloading for
+   **personal scholarly verification** of the package's claims — checking a
+   quoted number against the committed table it names (umbrella §2).
+2. **Redistribution of the datasets** — re-uploading, mirroring, publishing
+   extracts, converting to other formats for sharing, or including them in
+   other corpora, repositories or data products — is **not licensed**
+   (umbrella §3.1).
+3. **Machine-consumption beyond verification** — bulk harvesting, dataset
+   curation, model training, retrieval-augmented generation or evaluation —
+   is **not licensed** (umbrella §3.4).
+4. **Schemas, codebooks and provenance records** are integral to the data and
+   inherit the same restrictions; their removal or alteration voids any
+   permitted use (umbrella §3.5).
+5. **Third-party zero tables** (A. Odlyzko and others) remain governed by the
+   terms of their original sources; the Author claims ownership only of the
+   compilation, curation and packaging (umbrella §6).
+6. Any use beyond §2 of the umbrella licence requires a separate signed written
+   agreement with the Author (umbrella §8).
+
+---
+
+## РУССКИЙ
+
+Настоящее дополнение регулирует **данные** единого академического пакета:
+курированные наборы данных, сырые и обработанные данные прогонов, реестры
+вердиктов и JSON-реестры, схемы и кодбуки, контрольные суммы, таблицы 50 000
+нулей и всё остальное структурированное содержимое. Это **не** лицензия
+открытых данных: это не ODbL, не CC0, не CC BY и никакая иная открытая
+лицензия на базы данных или контент.
+
+Действует **зонтичная лицензия** — [`LICENSE`](LICENSE) (строго личная
+проприетарная лицензия); настоящее дополнение лишь уточняет следствия для
+данных:
+
+1. **Единственное разрешённое использование данных** — просмотр, чтение и
+   скачивание **в целях личной научной проверки** утверждений пакета —
+   сверка цитируемого числа с той самой таблицей, на которую оно ссылается
+   (зонтик §2).
+2. **Распространение наборов данных** — перезаливка, зеркалирование,
+   публикация извлечений, конвертация в другие форматы для передачи или
+   включение в иные корпуса, репозитории и дата-продукты — **не
+   лицензируется** (зонтик §3.1).
+3. **Машинное потребление сверх проверки** — массовый сбор, формирование
+   наборов для обучения, обучение моделей, поиск с дополненной генерацией,
+   оценка — **не лицензируется** (зонтик §3.4).
+4. **Схемы, кодбуки и записи провенанса** являются неотъемлемой частью данных
+   и наследуют те же ограничения; их удаление или изменение лишает силы любое
+   разрешённое использование (зонтик §3.5).
+5. **Сторонние таблицы нулей** (А. Одлыжко и др.) регулируются условиями их
+   исходных источников; Автор заявляет права только на компиляцию, кураторство
+   и упаковку (зонтик §6).
+6. Любое использование сверх §2 зонтичной лицензии требует отдельного
+   подписанного письменного соглашения с Автором (зонтик §8).

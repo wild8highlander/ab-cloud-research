@@ -1,0 +1,390 @@
+{
+  "_meta": {
+    "project": "AB-Cloud Research",
+    "palette": {
+      "background": "#05060f",
+      "cyan": "#00e5ff",
+      "magenta": "#ff2ec4",
+      "violet": "#a78bfa",
+      "gold": "#ffd60a"
+    },
+    "note": "Registry mapping every visual asset to the README(s) that use it. Validated by .github/workflows/assets-validate.yml",
+    "prompt_registry": "assets/prompts/AI_PROMPTS.md"
+  },
+  "banners": {
+    "hero-main": {
+      "file": "assets/banners/hero-main.webp",
+      "prompt": "P-01",
+      "used_by": [
+        "README.md"
+      ],
+      "size": "1344x756",
+      "format": "webp"
+    }
+  },
+  "icons": {
+    "icon-resonator": {
+      "file": "assets/icons/icon-resonator.png",
+      "prompt": "P-17"
+    },
+    "icon-zeta": {
+      "file": "assets/icons/icon-zeta.png",
+      "prompt": "P-18"
+    },
+    "icon-julia": {
+      "file": "assets/icons/icon-julia.png",
+      "prompt": "P-19"
+    },
+    "icon-verify": {
+      "file": "assets/icons/icon-verify.png",
+      "prompt": "P-20"
+    },
+    "icon-book": {
+      "file": "assets/icons/icon-book.png",
+      "prompt": "P-21"
+    },
+    "icon-chip": {
+      "file": "assets/icons/icon-chip.png",
+      "prompt": "P-22"
+    },
+    "icon-globe": {
+      "file": "assets/icons/icon-globe.png",
+      "prompt": "P-23"
+    },
+    "icon-crystal": {
+      "file": "assets/icons/icon-crystal.png",
+      "prompt": "P-24"
+    },
+    "icon-atom": {
+      "file": "assets/icons/icon-atom.png",
+      "prompt": "P-25"
+    }
+  },
+  "backgrounds": {
+    "bg-starfield": {
+      "file": "assets/backgrounds/bg-starfield.webp",
+      "prompt": "P-26"
+    },
+    "bg-matrix": {
+      "file": "assets/backgrounds/bg-matrix.webp",
+      "prompt": "P-27"
+    }
+  },
+  "og": {
+    "og-image": {
+      "files": [
+        "assets/og/og-image.png",
+        "assets/og/og-image.webp"
+      ],
+      "prompt": "P-28",
+      "size": "1152x604"
+    }
+  },
+  "avatar": {
+    "files": [
+      "assets/avatar/avatar.png",
+      "assets/avatar/avatar-256.png"
+    ],
+    "prompt": "P-29"
+  },
+  "svg": {
+    "divider-animated": "assets/svg/divider-animated.svg",
+    "badge-tests-passing": "assets/svg/badge-tests-passing.svg",
+    "progress-bars": [
+      "assets/svg/progress-tests.svg",
+      "assets/svg/progress-verification.svg",
+      "assets/svg/progress-formal.svg",
+      "assets/svg/progress-dataset.svg",
+      "assets/svg/progress-spinor64.svg",
+      "assets/svg/progress-monographs.svg"
+    ],
+    "dividers": {
+      "divider-animated": "assets/svg/divider-animated.svg",
+      "divider-cyan": "assets/svg/divider-cyan.svg",
+      "divider-magenta": "assets/svg/divider-magenta.svg",
+      "divider-violet": "assets/svg/divider-violet.svg",
+      "divider-gold": "assets/svg/divider-gold.svg",
+      "divider-green": "assets/svg/divider-green.svg",
+      "divider-purple": "assets/svg/divider-purple.svg",
+      "divider-blue": "assets/svg/divider-blue.svg",
+      "divider-gray": "assets/svg/divider-gray.svg"
+    }
+  },
+  "section_banners": {
+    "verification": {
+      "file": "assets/banners/banner-verification.webp",
+      "prompt": "P-02",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "verification/README.md"
+      ]
+    },
+    "formal": {
+      "file": "assets/banners/banner-formal.webp",
+      "prompt": "P-03",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "formal/README.md"
+      ]
+    },
+    "monographs": {
+      "file": "assets/banners/banner-monographs.webp",
+      "prompt": "P-04",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "projects/monographs/README.md"
+      ]
+    },
+    "quantum": {
+      "file": "assets/banners/banner-quantum.webp",
+      "prompt": "P-05",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "quantum/README.md"
+      ]
+    },
+    "hilbert-polya": {
+      "file": "assets/banners/banner-hilbert-polya.webp",
+      "prompt": "P-06",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "hilbert-polya/README.md"
+      ]
+    },
+    "dirac-lab": {
+      "file": "assets/banners/banner-dirac-lab.webp",
+      "prompt": "P-07",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "projects/dirac-lab/README.md"
+      ]
+    },
+    "lab-3d": {
+      "file": "assets/banners/banner-lab-3d.webp",
+      "prompt": "P-08",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "projects/lab-3d/README.md"
+      ]
+    },
+    "results": {
+      "file": "assets/banners/banner-results.webp",
+      "prompt": "P-09",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "results/README.md"
+      ]
+    },
+    "academic": {
+      "file": "assets/banners/banner-academic.webp",
+      "prompt": "P-10",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "academic/README.md"
+      ]
+    },
+    "code": {
+      "file": "assets/banners/banner-code.webp",
+      "prompt": "P-11",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "code/README.md"
+      ]
+    },
+    "apps": {
+      "file": "assets/banners/banner-apps.webp",
+      "prompt": "P-12",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "apps/README.md"
+      ]
+    },
+    "wave-attractors": {
+      "file": "assets/banners/banner-wave-attractors.webp",
+      "prompt": "P-13",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "wave-attractors/README.md"
+      ]
+    },
+    "vortex": {
+      "file": "assets/banners/banner-vortex.webp",
+      "prompt": "P-14",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "vortex/README.md"
+      ]
+    },
+    "meridian": {
+      "file": "assets/banners/banner-meridian.webp",
+      "prompt": "P-15",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "meridian/README.md"
+      ]
+    },
+    "docs": {
+      "file": "assets/banners/banner-docs.webp",
+      "prompt": "P-16",
+      "size": "1344x336",
+      "format": "webp",
+      "used_by": [
+        "docs/README.md"
+      ]
+    }
+  },
+  "wave_deep_dive": {
+    "_note": "W1 folder deep-dive (v2): one unique AI banner per README + hero + avatar. SMIL companions: projects/wave-attractors/assets/visuals/ (32 files, not raster-managed).",
+    "assets": {
+      "wave-hero": {
+        "file": "projects/wave-attractors/assets/ai/hero.webp",
+        "prompt": "P-W1",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/README.md"
+        ],
+        "size": "1344x756",
+        "format": "webp"
+      },
+      "wave-ci": {
+        "file": "projects/wave-attractors/assets/ai/banner-ci.webp",
+        "prompt": "P-W2",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/.github/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-workflows": {
+        "file": "projects/wave-attractors/assets/ai/banner-workflows.webp",
+        "prompt": "P-W3",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/.github/workflows/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-assets": {
+        "file": "projects/wave-attractors/assets/ai/banner-assets.webp",
+        "prompt": "P-W4",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/assets/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-docs": {
+        "file": "projects/wave-attractors/assets/ai/banner-docs.webp",
+        "prompt": "P-W5",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/docs/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-package": {
+        "file": "projects/wave-attractors/assets/ai/banner-package.webp",
+        "prompt": "P-W6",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-data": {
+        "file": "projects/wave-attractors/assets/ai/banner-data.webp",
+        "prompt": "P-W7",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/data/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-figures": {
+        "file": "projects/wave-attractors/assets/ai/banner-figures.webp",
+        "prompt": "P-W8",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/figures/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-monograph": {
+        "file": "projects/wave-attractors/assets/ai/banner-monograph.webp",
+        "prompt": "P-W9",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/monograph/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-report": {
+        "file": "projects/wave-attractors/assets/ai/banner-report.webp",
+        "prompt": "P-W10",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/report/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-scripts": {
+        "file": "projects/wave-attractors/assets/ai/banner-scripts.webp",
+        "prompt": "P-W11",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/scripts/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-julia": {
+        "file": "projects/wave-attractors/assets/ai/banner-julia.webp",
+        "prompt": "P-W12",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/scripts/julia/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-monograph-build": {
+        "file": "projects/wave-attractors/assets/ai/banner-monograph-build.webp",
+        "prompt": "P-W13",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/scripts/monograph/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-report-build": {
+        "file": "projects/wave-attractors/assets/ai/banner-report-build.webp",
+        "prompt": "P-W14",
+        "used_by": [
+          "/home/z/my-project/ab-cloud-research/projects/wave-attractors/wave_attractors/scripts/report/README.md"
+        ],
+        "size": "1344x672",
+        "format": "webp"
+      },
+      "wave-avatar": {
+        "file": "projects/wave-attractors/assets/ai/avatar.webp",
+        "prompt": "P-W15",
+        "used_by": [
+          "all 14 projects/wave-attractors READMEs (footer emblem)"
+        ],
+        "size": "1024x1024",
+        "format": "webp"
+      }
+    }
+  }
+}

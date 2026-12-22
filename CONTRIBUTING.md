@@ -30,7 +30,8 @@ on-topic are welcome.
    external packages.
 3. Verify locally:
    ```bash
-   julia code/ab_cloud_v19.jl --quick          # must pass both passes
+   julia code/ab_cloud_full.jl --test 1         # smoke: must PASS
+julia code/ab_cloud_full.jl --test all       # full two-pass suite (30-60 min)
    cd verification/python && python3 ab_cloud_verify.py --zeros ../data/zeta_zeros_50000.txt
    ```
 4. Commit with a [conventional message](https://www.conventionalcommits.org/):
@@ -45,7 +46,7 @@ on-topic are welcome.
 ## Reporting numerical discrepancies
 
 If ⟨r⟩, KS or any other number differs from
-[`results/verification_run_v18_37tests_2026-08-28.txt`](results/verification_run_v18_37tests_2026-08-28.txt):
+[`results/verification_run_v18_37tests_2026-08-28.txt`](results/Test%201-37%20ab_cloud_full.jl/verification_run_v18_37tests_2026-08-28.txt):
 
 1. State your Julia version (`julia --version`), OS and CPU;
 2. Attach the **full log** of your run (the suite writes it next to the report);
