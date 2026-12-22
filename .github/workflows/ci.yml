@@ -57,6 +57,8 @@ jobs:
     name: Markdown lint
     runs-on: ubuntu-24.04
     steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v24
       - uses: actions/checkout@v7
       # The glob surface lives in .markdownlint-cli2.jsonc (single source of
       # truth): the curated root/docs/formal/code/verification/projects/hilbert-polya
