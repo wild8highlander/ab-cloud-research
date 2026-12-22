@@ -4,7 +4,7 @@
   "conceptdoi": "10.5281/zenodo.21825393",
   "publication_date": "2026-08-28",
   "version": "1.0.0",
-  "license": "Custom-Research-License",
+  "license": "other-nc",
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "creators": [
@@ -15,12 +15,12 @@
       "gnd": null
     }
   ],
-  "description": "<p>The AB-cloud is a Hofstadter Hamiltonian decorated with topological vortices whose Aharonov-Bohm phases are derived from the non-trivial zeros of the Riemann zeta function. The repository contains: five monograph editions (v22 RU/EN/ZH + original author v21 RU/EN) in md/html/docx/pdf/pptx/tex with 131 figures at 600 dpi; the canonical 37-test two-pass Julia verification suite (dependency-free, interactive menu, Physics Lab with 22 experiments, 3D laboratory with 30 tests, --quick CI mode); an independent 10-language verification stack (C++, Fortran, Go, Haskell, JavaScript, Julia, MATLAB, Python, R, Rust) with zeta-zero datasets up to 2,000,000 zeros; and a 3D lattice laboratory (36\u00b3 Hofstadter lattices, 5000 embedded zeros).</p>",
+  "description": "<p>The AB-cloud is a Hofstadter Hamiltonian decorated with topological vortices whose Aharonov-Bohm phases are derived from the non-trivial zeros of the Riemann zeta function. The repository contains: five monograph editions (v22 RU/EN/ZH + original author v21 RU/EN) in md/html/docx/pdf/pptx/tex with 131 figures at 600 dpi; the canonical 37-test two-pass Julia verification suite (dependency-free, interactive menu, Physics Lab with 22 experiments, 3D laboratory with 30 tests, --quick CI mode); an independent 10-language verification stack (C++, Fortran, Go, Haskell, JavaScript, Julia, MATLAB, Python, R, Rust) with zeta-zero datasets up to 2,000,000 zeros; and a 3D lattice laboratory (36³ Hofstadter lattices, 5000 embedded zeros).</p>",
   "keywords": [
     "AB-cloud",
     "Hofstadter Hamiltonian",
     "Riemann zeta function",
-    "Hilbert-P\u00f3lya hypothesis",
+    "Hilbert-Pólya hypothesis",
     "random matrix theory",
     "GUE",
     "Aharonov-Bohm effect",
@@ -44,5 +44,6 @@
       "relation": "isVersionOf",
       "scheme": "doi"
     }
-  ]
+  ],
+  "notes": "License: AB-Cloud Research Custom Research License (see LICENSE in the record archive) — personal author license: view/read, private non-commercial academic study, local reproducibility runs and citation permitted; redistribution and commercial use forbidden."
 }

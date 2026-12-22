@@ -16,6 +16,12 @@ extend-exclude = [
     "AB_Cloud_Academic_Package/unpacked",
     "**/outputs",
     "**/run_data",
+    # Build fragments of the single-file Python port: each partN_*.py is a
+    # concatenation slice, not a module — names (np, math, Config, TESTS,
+    # log_result, …) are defined in part1_core.py and consumed downstream
+    # with no per-part imports, so F821 "undefined name" is false-positive
+    # by construction. The assembled monolith ab_cloud_full.py IS linted.
+    "code/python/abpy_parts",
 ]
 
 [lint]

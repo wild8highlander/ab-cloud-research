@@ -78,7 +78,7 @@
 [![Makefile](https://img.shields.io/badge/Build-Make-427818?style=for-the-badge&logo=gnu&logoColor=white)](./Makefile)
 [![Dependabot](https://img.shields.io/badge/Dependabot-Enabled-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)](./.github/dependabot.yml)
 [![FAIR](https://img.shields.io/badge/FAIR-Compliant-2EA043?style=for-the-badge&logo=openaccess&logoColor=white)](https://fair-software.eu)
-[![Version](https://img.shields.io/badge/Version-v1.2.1-2EA043?style=for-the-badge&logo=git&label=Version)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-v1.5.2-2EA043?style=for-the-badge&logo=git&label=Version)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-Strictly%20Personal%20%C2%B7%20Custom%20Research-D97706?style=for-the-badge&label=License)](LICENSE)
 [![Run](https://img.shields.io/badge/Julia%20Suite-37%20%C3%97%202%20passes%20%2B%20Test%2038-9558B2?style=for-the-badge&logo=julia&label=Run)](results/Test%201-37%20ab_cloud_full.jl/run_20260902_134759/)
 [![Zeta Data](https://img.shields.io/badge/%CE%B6%20zeros%20embedded-2%2C001%2C058-4FC3F7?style=for-the-badge&label=Frozen%20Data)](verification/data/)
@@ -1351,9 +1351,10 @@ READMEs are maintained in English.
   `setup-julia@v3`, `release-drafter@v7`), so the open Dependabot PRs are
   safe to close as already-applied.
 - **Tags**: `v1.2.0` — the tagged snapshot of the self-documenting-repository
-  state; the current tree corresponds to the **v1.2.1** entry of
+  state; the current tree corresponds to the **v1.5.2** entry of
   [`CHANGELOG.md`](CHANGELOG.md) (v1.1.0 — spinor64 + run artifacts + React
-  apps; v1.2.0 — documentation deep dive; v1.2.1 — the front page restored).
+  apps; v1.2.0 — documentation deep dive; v1.2.1 — the front page restored;
+v1.5.2 — CI & Zenodo December repair wave).
 
 ## ⚙️ CI/CD — what runs on every push
 

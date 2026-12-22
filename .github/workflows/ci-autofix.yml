@@ -56,8 +56,8 @@ jobs:
 
           C_CAST_OLD = "int *spf = calloc(N + 1, sizeof(int));"
           C_CAST_NEW = "int *spf = (int *)calloc(N + 1, sizeof(int));"
-          patch("Hilbert_Polya/multilang/c/verify_core.c", C_CAST_OLD, C_CAST_NEW)
-          patch("AB_Cloud_Quantum_Research/modules/core_spectrum/multilang/c/verify_core.c",
+          patch("projects/hilbert-polya/multilang/c/verify_core.c", C_CAST_OLD, C_CAST_NEW)
+          patch("projects/quantum-research/modules/core_spectrum/multilang/c/verify_core.c",
                 C_CAST_OLD, C_CAST_NEW)
 
           F = "verification/fortran/ab_cloud_verify.f90"
@@ -96,7 +96,7 @@ jobs:
 
           # Regenerate 02_data/checksums.sha256 (order-preserving; hashes of
           # unchanged datasets stay byte-identical).
-          base = pathlib.Path("AB_Cloud_Academic_Package/AB_Cloud_Academic_Package/02_data")
+          base = pathlib.Path("projects/academic-package/02_data")
           man = base / "checksums.sha256"
           entries = []
           for line in man.read_text(encoding="utf-8").splitlines():
@@ -122,12 +122,12 @@ jobs:
       - name: Verify with the real gates (g++, gfortran, sha256sum, yamllint)
         run: |
           set -euo pipefail
-          g++ -std=c++17 -fsyntax-only Hilbert_Polya/multilang/c/verify_core.c
-          g++ -std=c++17 -fsyntax-only AB_Cloud_Quantum_Research/modules/core_spectrum/multilang/c/verify_core.c
+          g++ -std=c++17 -fsyntax-only projects/hilbert-polya/multilang/c/verify_core.c
+          g++ -std=c++17 -fsyntax-only projects/quantum-research/modules/core_spectrum/multilang/c/verify_core.c
           (cd verification/fortran && gfortran -cpp -fsyntax-only ab_cloud_verify.f90)
           (cd verification/fortran && gfortran -cpp -fsyntax-only ab_cloud_verify_en.f90)
           (cd verification/fortran && gfortran -cpp -fsyntax-only ab_cloud_verify_ru.f90)
-          (cd AB_Cloud_Academic_Package/AB_Cloud_Academic_Package/02_data && sha256sum -c checksums.sha256 --quiet)
+          (cd projects/academic-package/02_data && sha256sum -c checksums.sha256 --quiet)
           pip install --quiet yamllint
           yamllint -c .yamllint.yaml .github/workflows/polyglot.yml
           echo "ALL VERIFICATIONS PASSED"
