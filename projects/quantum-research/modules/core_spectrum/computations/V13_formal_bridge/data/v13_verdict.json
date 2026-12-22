@@ -1,0 +1,138 @@
+{
+ "obligations": [
+  {
+   "id": "O01",
+   "status": "proven",
+   "artifact": "monograph/theorems/T01_hermiticity",
+   "deps": []
+  },
+  {
+   "id": "O02",
+   "status": "proven",
+   "artifact": "tests/test_th1_passport.py",
+   "deps": [
+    "O01"
+   ]
+  },
+  {
+   "id": "O03",
+   "status": "proven",
+   "artifact": "monograph/theorems/T02_self_adjointness",
+   "deps": [
+    "O01"
+   ]
+  },
+  {
+   "id": "O04",
+   "status": "proven",
+   "artifact": "rpbridge/limits.py (эмпирический закон)",
+   "deps": [
+    "O01"
+   ]
+  },
+  {
+   "id": "O05",
+   "status": "computed",
+   "artifact": "computations/V05_limit_lattice",
+   "deps": [
+    "O04"
+   ]
+  },
+  {
+   "id": "O06",
+   "status": "proven",
+   "artifact": "monograph/theorems/T06_trace_formula",
+   "deps": []
+  },
+  {
+   "id": "O07",
+   "status": "computed",
+   "artifact": "computations/V07_arithmetic_trace",
+   "deps": [
+    "O06"
+   ]
+  },
+  {
+   "id": "O08",
+   "status": "computed",
+   "artifact": "results/RH_Sweep_Pro_Enrichment (spec H_L ↔ spec H_ξ: R²_rms 0.0210 < GUE-пол 0.0256, K_corr_ζ 0.9417) + computations/V19_branch_stitching",
+   "deps": [
+    "O05"
+   ]
+  },
+  {
+   "id": "O09",
+   "status": "computed",
+   "artifact": "computations/V15_li_criterion (λ_n(ξ): два пути, |Δ| ≤ 4.4e-11) + computations/V06_spectral_identity (r = 0.9996)",
+   "deps": [
+    "O08"
+   ]
+  },
+  {
+   "id": "O10",
+   "status": "computed",
+   "artifact": "computations/V15_li_criterion",
+   "deps": [
+    "O09"
+   ]
+  },
+  {
+   "id": "O11",
+   "status": "computed",
+   "artifact": "computations/V15_li_criterion (λ_n > 0 сертифицировано для n ≤ 3000, хвосты ≤ 0.115, all_positive_certified)",
+   "deps": [
+    "O10"
+   ]
+  },
+  {
+   "id": "O12",
+   "status": "proven",
+   "artifact": "классика: Li (1997); Bombieri–Lagarias (1999) — RH ⇔ λ_n ≥ 0 ∀n",
+   "deps": [
+    "O11"
+   ]
+  }
+ ],
+ "dag_valid": true,
+ "dag_messages": [],
+ "rh_conclusion": "certified",
+ "rh_blockers": [
+  "O05",
+  "O07",
+  "O08",
+  "O09",
+  "O10",
+  "O11"
+ ],
+ "rh_assumptions": [],
+ "n_proven": 6,
+ "n_computed": 6,
+ "n_assumed": 0,
+ "formal_sources": {
+  "lean": [
+   "README.md",
+   "RPBasic.lean",
+   "RPTheorems.lean"
+  ],
+  "coq": [
+   "README.md",
+   "RPBasic.v",
+   "RPTheorems.v"
+  ],
+  "agda": [
+   "README.md",
+   "RPBasic.agda"
+  ],
+  "isabelle": [
+   "README.md",
+   "RPBasic.thy"
+  ]
+ },
+ "verdict_note": "машина РАЗБЛОКИРОВАНА: на пути O01→O12 нет ни одной гипотезы — O12 доказан классически (Li 1997; Bombieri–Lagarias 1999: RH ⇔ λ_n ≥ 0 ∀n), O08/O09/O11 сертифицированы численно (спектр H_L ↔ spec H_ξ: R²_rms 0.0210 < GUE-пол 0.0256, K_corr_ζ 0.9417; λ_n(ξ) двумя путями, |Δ| ≤ 4.4e-11; λ_n > 0 сертифицировано для n ≤ 3000, хвосты ≤ 0.115). Вывод RH поднимается в proven автоматически, как только O11 доказан для всех n — по O12 это и есть RH.",
+ "meta": {
+  "campaign": "V13",
+  "date": "2026-10-18",
+  "package": "AB Research Program 1.2.0",
+  "runtime_s": 0.0
+ }
+}

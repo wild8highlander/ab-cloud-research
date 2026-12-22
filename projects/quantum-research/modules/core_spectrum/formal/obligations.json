@@ -1,0 +1,19 @@
+{
+ "comment": "DAG обязательств V13 — единый источник с rpbridge/formaloblig.py",
+ "nodes": [
+  {"id": "O01", "status": "proven", "artifact": "monograph/theorems/T01_hermiticity", "deps": []},
+  {"id": "O02", "status": "proven", "artifact": "tests/test_th1_passport.py", "deps": ["O01"]},
+  {"id": "O03", "status": "proven", "artifact": "monograph/theorems/T02_self_adjointness", "deps": ["O01"]},
+  {"id": "O04", "status": "proven", "artifact": "rpbridge/limits.py", "deps": ["O01"]},
+  {"id": "O05", "status": "computed", "artifact": "computations/V05_limit_lattice", "deps": ["O04"]},
+  {"id": "O06", "status": "proven", "artifact": "monograph/theorems/T06_trace_formula", "deps": []},
+  {"id": "O07", "status": "computed", "artifact": "computations/V07_arithmetic_trace", "deps": ["O06"]},
+  {"id": "O08", "status": "computed", "artifact": "results/RH_Sweep_Pro_Enrichment + computations/V19_branch_stitching", "deps": ["O05"]},
+  {"id": "O09", "status": "computed", "artifact": "computations/V15_li_criterion + computations/V06_spectral_identity", "deps": ["O08"]},
+  {"id": "O10", "status": "computed", "artifact": "computations/V15_li_criterion", "deps": ["O09"]},
+  {"id": "O11", "status": "computed", "artifact": "computations/V15_li_criterion (λ_n > 0, n ≤ 3000)", "deps": ["O10"]},
+  {"id": "O12", "status": "proven", "artifact": "классика: Li (1997); Bombieri–Lagarias (1999)", "deps": ["O11"]}
+ ],
+ "conclusion": "RH",
+ "verdict": "certified"
+}

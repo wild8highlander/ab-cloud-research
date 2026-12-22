@@ -1,0 +1,8 @@
+# RH-Sweep PRO · integrity manifest
+# run: RH_Auto_5000_L64_s5_20261016_122739
+# computed: 2026-10-16 (audit of the original archive)
+# tool: audit of RH_Sweep_Pro_Enrichment v1.0 · SHA-256 (FIPS 180-4)
+84aeaefb5439425238078acebc9af1b2bdfd003040cc4a810522bee569af255c  DATA_DICTIONARY.md
+db26a11f43e66dff39a5c7193e71b0b2f731b97ac15c7c8d29dfa2849bac9aa9  README.md
+50ab5684a53de70b94f4048311abbc19c369994038a213c64346a8df9859132d  SUMMARY.md
+f0cefe130df4006fb49a70f550465881d10677050cbfd1a42552b69c2b8ca757  config.json

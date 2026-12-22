@@ -16,9 +16,9 @@ cd ab-cloud-research
 Julia **≥ 1.10** is required; the suite is **dependency-free** (no `Pkg.add` needed).
 
 ```bash
-julia code/ab_cloud_v19.jl --quick     # 16×16 → 32×32, ζ ≤ 5000, both passes (~3–5 min)
-julia code/ab_cloud_v19.jl --test all  # full two-pass 37-test suite (30–60 min)
-julia code/ab_cloud_v19.jl             # interactive menu (37 tests + Physics Lab + 3D lab)
+julia code/ab_cloud_full.jl --test 1     # 16×16 → 32×32, ζ ≤ 5000, both passes (~3–5 min)
+julia code/ab_cloud_full.jl --test all  # full two-pass 39-test suite (30–60 min)
+julia code/ab_cloud_full.jl                # interactive menu (39 tests + Physics Lab + 3D lab)
 ```
 
 In the interactive menu:
@@ -33,7 +33,7 @@ In the interactive menu:
 
 ```bash
 cd verification/python
-python3 ab_cloud_verify.py --zeros ../data/zeta_zeros_50000.txt
+python3 run_verify.py --zeros 5000 --objection all --lang en
 ```
 
 Choose your language in `verification/` (cpp, fortran, go, haskell,
