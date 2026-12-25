@@ -33,7 +33,7 @@ jobs:
             "mkdocs-minify-plugin==0.8.0"
       - name: Build site (strict — warnings fail the build)
         run: mkdocs build --strict
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist-docs
   deploy:
