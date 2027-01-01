@@ -1,5 +1,5 @@
 # runtime deps of the Python reference runner
 numpy>=2.5.4
-pyyaml>=6.0
+pyyaml>=6.0.5
 typer>=0.31.0
 rich>=13.0
